@@ -1,6 +1,6 @@
 # Repressilator Simulation
 
-This project simulates the dynamics of a repressilator — a synthetic genetic oscillator — using various numerical integration methods for solving systems of ordinary differential equations (ODEs).
+This project simulates the dynamics of a repressilator, a synthetic genetic oscillator, using various numerical integration methods for solving systems of ordinary differential equations (ODEs).
 
 ---
 
